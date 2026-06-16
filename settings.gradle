@@ -2,8 +2,6 @@ pluginManagement {
     repositories {
         gradlePluginPortal()
         maven { url = 'https://maven.fabricmc.net' }
-        maven { url = 'https://maven.quiltmc.org/repository/release' }
-        maven { url = 'https://maven.quiltmc.org/repository/snapshot' }
         maven { url = 'https://maven.neoforged.net/releases' }
         mavenCentral()
     }
@@ -16,5 +14,4 @@ plugins {
 rootProject.name = 'BetterDoors'
 
 include 'fabric'
-include 'quilt'
 include 'neoforge'
