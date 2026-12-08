@@ -14,7 +14,7 @@ Server-side mod that adds:
 
 ## Target versions
 
-- Minecraft `26.3.x`
+- Minecraft `26.4.x`
 - Java `25`
 
 ## Build
